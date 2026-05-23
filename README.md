@@ -182,5 +182,5 @@ Feel free to open a **Pull Request** and add it!
 
 **GitHub:** [Gana-Y](https://github.com/Gana-Y)
 
-> ⭐ If this helped you, please **star this repository** —
-  it keeps me motivated to keep adding more! 🙏
+> ⭐ If this helped you,  **star this repository** —
+  it keeps me motivated to keep adding more!🙂
